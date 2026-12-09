@@ -1,0 +1,53 @@
+task 0 :- 
+question 1 :- 
+ please enter your message: what time is it right now?
+I don't have access to your real-time location or device clock, so I cannot tell you the exact current time.
+
+To find out the time:
+*   Check the clock on your **phone**, **computer**, or **watch**.
+*   Search "current time" in a web browser.
+*   If you let me know your **time zone** or **city**, I can tell you the current time in that location (based on UTC).
+
+
+
+
+
+question 2:-please enter your message: what is 4589 * 7321?
+To calculate $4589 \times 7321$, we can break it down step-by-step:
+
+### Step 1: Multiply 4589 by each digit of 7321
+
+1.  **$4589 \times 1 = 4589$**
+2.  **$4589 \times 20 = 91,780$**
+3.  **$4589 \times 300 = 1,376,700$**
+4.  **$4589 \times 7000 = 32,123,000$**
+
+### Step 2: Add the results together
+
+$$
+\begin{array}{r}
+   32,123,000 \\
+    1,376,700 \\
+       91,780 \\
+        4,589 \\
+\hline
+   33,596,069 \\
+\end{array}
+$$
+
+### Final Answer:
+**33,596,069**
+
+
+
+
+
+
+question 3 :-please enter your message: remember that i like chai
+Got it. I’ve noted that you like chai. ☕
+
+
+
+question 4 :- 
+please enter your message: what do i like?
+You like **chai**. ☕

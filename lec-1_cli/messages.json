@@ -1,0 +1,32 @@
+[
+  { "role": "user", "content": "what is the capital of USA" },
+  {
+    "role": "assistant",
+    "content": "The capital of the United States is **Washington, D.C.** (District of Columbia).\n\nIt is important to note that Washington, D.C., is not part of any U.S. state; it is a federal district under the direct jurisdiction of the U.S. Congress."
+  },
+  { "role": "user", "content": "what is the capital of mexico" },
+  {
+    "role": "assistant",
+    "content": "The capital of Mexico is **Mexico City** (officially *Ciudad de México*).\n\nIt is one of the largest cities in the world and serves as the political, economic, and cultural center of the country."
+  },
+  { "role": "user", "content": "what is the capital of mexico" },
+  {
+    "role": "assistant",
+    "content": "The capital of Mexico is **Mexico City** (officially *Ciudad de México*).\n\nIt is one of the largest cities in the world and serves as the political, economic, and cultural center of the country."
+  },
+  { "role": "user", "content": "what is the capital of mexico" },
+  {
+    "role": "assistant",
+    "content": "The capital of Mexico is **Mexico City** (officially *Ciudad de México*)."
+  },
+  { "role": "user", "content": "what is the capital of mexico" },
+  {
+    "role": "assistant",
+    "content": "The capital of Mexico is **Mexico City** (officially *Ciudad de México*)."
+  },
+  { "role": "user", "content": "what is the capital of mexico" },
+  {
+    "role": "assistant",
+    "content": "The capital of Mexico is **Mexico City** (officially *Ciudad de México*)."
+  }
+]
