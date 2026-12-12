@@ -1,6 +1,6 @@
 import { tool } from "langchain";
 import fs from "fs/promises";
-import z from "zod";
+import * as z from "zod";
 
 const events = JSON.parse(await fs.readFile("./events.json", "utf-8"));
 
