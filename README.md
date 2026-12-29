@@ -1,4 +1,5 @@
 <!-- "# GENERATIVE-AI"  -->
+
 # GENERATIVE-AI
 
 Hands-on Generative AI projects, experiments, and workshop learnings built with **Node.js**, **LangChain**, and **LangGraph**.
@@ -10,6 +11,7 @@ Hands-on Generative AI projects, experiments, and workshop learnings built with 
 A modular command-line AI assistant powered by **LangGraph (`StateGraph`)** and **Cohere** (via `@langchain/openai` compatibility layer), featuring custom file tools and persistent local configuration.
 
 ### Features
+
 - **Agentic Workflow (`LangGraph`):** Conditional routing between `LLM` and `TOOL` nodes using `StateGraph` and Zod state validation.
 - **Custom File Tools (`langchain/tool` + `fs/promises`):**
   - `read_file` — Read file contents from a given path
@@ -45,12 +47,14 @@ lec-8-cloude-code/
 ## Getting Started
 
 1. **Clone the repository**
+
    ```bash
-  git clone https://github.com/tanushprajapati403-cyber/GENERATIVE-AI.git
+   git clone https://github.com/tanushprajapati403-cyber/GENERATIVE-AI.git
    cd GENERATIVE-AI/lec-8-cloude-code
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
@@ -64,6 +68,7 @@ lec-8-cloude-code/
 ---
 
 ## Roadmap & Upcoming Additions
+
 - [x] Modular Node.js CLI architecture with `config.json` persistence
 - [x] LangGraph `StateGraph` with `LLM` ↔ `TOOL` conditional routing
 - [x] Custom file I/O tools (`read_file`, `create_file`, `update_file`, `list_files`)
